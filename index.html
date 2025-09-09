@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ola Pastries & Cakes</title>
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(135deg, #ffe6e6, #fff9f0);
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: #ff9aa2;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 2rem;
+    }
+    header p {
+      font-style: italic;
+    }
+
+    nav {
+      background: #fff;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      padding: 10px;
+      border-bottom: 1px solid #eee;
+    }
+    nav a {
+      text-decoration: none;
+      color: #ff758f;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #ff758f;
+      margin-bottom: 10px;
+      text-align: center;
+    }
+
+    .cakes-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      text-align: center;
+    }
+    .cake-card {
+      background: white;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .cake-card img {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .contact-box {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .contact-box button {
+      background: #ff758f;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      font-size: 1rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .contact-box button:hover {
+      background: #ff5773;
+    }
+
+    footer {
+      background: #ff9aa2;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+    }
+
+    /* Small animation for header */
+    @keyframes slideDown {
+      from {transform: translateY(-20px); opacity: 0;}
+      to {transform: translateY(0); opacity: 1;}
+    }
+    header, section, footer {
+      animation: slideDown 0.6s ease-in;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Ola Pastries & Cakes</h1>
+    <p>Your satisfaction is our right 🎂</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#cakes">Cakes & Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      We started baking out of a passion for creating delicious and beautiful cakes for family and friends.
+      Today, Ola Pastries & Cakes is known for unique flavors, elegant designs, and top-notch taste that
+      keeps customers coming back.
+    </p>
+  </section>
+
+  <section id="cakes">
+    <h2>Cakes & Services</h2>
+    <div class="cakes-list">
+      <div class="cake-card">
+      <h3>CLICK THE BUTTON BELOW TO BOOK ON CAKES ORDER</h3>
+      <button onclick="openWhatsApp()">Order via WhatsApp</button>
+      </div>
+      <div class="cake-card">
+         <video controls width="100%" style="border-radius: 6px;">
+          <source src="eggrolls buns.mp4" type="video/mp4"></video>
+        <h3>EggRolls&Puff-Puff</h3>
+        <p>₦500-₦50</p>
+      </div>
+      <div class="cake-card">
+        <video controls width="100%" style="border-radius: 6px;">
+          <source src="ores.mp4.mp4" type="video/mp4"></video>
+        <h3>Ores-Cake</h3>
+        <p>₦10,000</p>
+        <H6><B>NOTE:</B>It is also available in different shapes</H6>
+      </div>
+      
+      <div class="cake-card">
+         <video controls width="100%" style="border-radius: 6px;">
+          <source src="sausage.mp4" type="video/mp4"></video>
+        <h3>Sausages</h3>
+        <p>₦200-₦500</p>
+      </div>
+      <div class="cake-card">
+        <video controls width="100%" style="border-radius: 6px;">
+          <source src="doungnut.mp4" type="video/mp4"></video>
+        <h3>Doughnuts</h3>
+        <p>₦500-₦1500</p>
+        <h6><b>NOTE:</b>AVAILABLE IN DIFFERENT FLAVOURS AND TYPES</h6>
+      </div>
+      <div class="cake-card">
+       <video controls width="100%" style="border-radius: 6px;">
+          <source src="cupcake.mp4" type="video/mp4"></video>
+        <h3>CupCakes</h3>
+        <p>₦1500-₦300</p>
+      </div>
+    </div>
+    <p style="text-align:center; margin-top:15px;">
+      We deliver within ijebuode/lagos and neighboring areas. Delivery fees apply depending on distance.
+    </p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact & Booking</h2>
+    <div class="contact-box">
+      <p><strong>Phone:</strong> 08122145066</p>
+      <p><strong>WhatsApp:</strong> 08122145066</p>
+      <!-- <p><strong>Instagram:</strong> <a href="#" target="_blank">@ola_pastries_cake</a></p> -->
+      <p><strong>SnapChat:</strong> <a href="https://www.snapchat.com/add/olamiposi291?share_id=hsx68y0kj-8&locale=en-GB" target="_blank">Ola Pastries & Cake</a></p>
+      <p><strong>TikTok:</strong> <a href="https://vt.tiktok.com/ZSAWHFYqV/" target="_blank">@ola_pastries</a></p>
+      <p><em>To book, please pay 50% deposit before baking.</em></p>
+      <button onclick="openWhatsApp()">Order via WhatsApp</button>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <blockquote style="background:white; padding:15px; border-radius:6px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      “Your cake is the best 🥳 🎂 The taste is top notch!”
+    </blockquote>
+  </section>
+
+  <footer>
+    &copy; 2025 Ola Pastries & Cakes. All rights reserved.
+  </footer>
+  
+
+<script>
+function openWhatsApp() {
+  const phone = "2348122145066"; // +234 for Nigeria, no 0
+  const text = encodeURIComponent("Hello Ola Pastries & Cakes! I’d like to order a cake.");
+  window.open("https://wa.me/" + phone + "?text=" + text, "_blank");
+}
+</script>
+</body>
+</html>
